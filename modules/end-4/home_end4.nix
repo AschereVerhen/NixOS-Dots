@@ -1,8 +1,5 @@
 {
-  config,
-  lib,
   pkgs,
-  #nixgl,
   quickshell,
   home_attrs,
   ...
@@ -49,20 +46,6 @@ in
 
 {
   programs.home-manager.enable = true;
-  # inside home_end4.nix
-  gtk = {
-    enable = true;
-    theme = {
-      name = "Adwaita";
-    };
-    gtk3.extraConfig = {
-      gtk-application-prefer-dark-theme = 1;
-    };
-    gtk4.extraConfig = {
-      gtk-application-prefer-dark-theme = 1;
-    };
-  };
-
   xdg.portal = {
     enable = true;
     extraPortals = with pkgs; [
@@ -77,15 +60,7 @@ in
       common = {
         default = [ "gtk" ];
       };
-      hyprland = {
-        default = [
-          "hyprland"
-          "gtk"
-        ];
-        "org.freedesktop.impl.portal.Settings" = [ "gtk" ];
-      };
     };
-
   };
   # Note: The following generate files under ~/.config/fontconfig/conf.d/
   # fontconfig may rely on this to properly find fonts installed via Nix.
@@ -99,8 +74,6 @@ in
     extraConfig = "";
     enable = true;
     configType = "lua";
-    ## Use NixGL
-    #package = config.lib.nixGL.wrap pkgs.hyprland;
     package = pkgs.hyprland;
   };
 
@@ -153,7 +126,7 @@ in
         bibata-cursors
 
         ### illogical-impulse-fonts-themes
-        # adw-gtk3 # adw-gtk-theme-git
+        adw-gtk3 # adw-gtk-theme-git
         kdePackages.breeze
         kdePackages.breeze-icons # breeze
         (pkgs.callPackage ./local_pkgs/breeze-plus.nix { breeze-icons = pkgs.kdePackages.breeze-icons; })

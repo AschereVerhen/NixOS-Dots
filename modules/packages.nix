@@ -30,7 +30,9 @@
     alejandra
     nixd
     nixfmt
-
+    glib
+    clang-tools
+    clang-analyzer
     # Editors
     neovim
 

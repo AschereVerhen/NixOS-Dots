@@ -44,6 +44,7 @@ in
     gnome-tweaks
     rnote
     gnome-clocks
+    jetbrains.clion
   ];
 
   # Example: Override or add new module settings

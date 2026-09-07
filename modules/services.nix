@@ -6,7 +6,7 @@
       variant = "";
     };
   };
-
+  services.displayManager.gdm.enable = true;
   services.printing.enable = true;
   services.flatpak.enable = true;
   networking.networkmanager.enable = true;

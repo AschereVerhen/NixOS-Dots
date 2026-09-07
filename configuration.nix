@@ -13,23 +13,30 @@
     ./modules/locale.nix
     ./modules/services.nix
     ./modules/games.nix
+    ./modules/gnome.nix
+    ./modules/networking.nix
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
   documentation.man = {
-    enable = true;
-    cache.enable = true;
-    man-db.enable = true;
+    enable = false;
+    cache.enable = false;
+    man-db.enable = false;
   };
   networking.hostName = "arcturus";
   time.timeZone = "Asia/Kolkata";
 
   users.users."aschere" = {
     isNormalUser = true;
+    name = "aschere";
+    linger = true;
     description = "Aschere Verhen";
     extraGroups = [
       "networkmanager"
       "wheel"
+      "video"
+      "audio"
+      "input"
     ];
     shell = pkgs.nushell;
   };
