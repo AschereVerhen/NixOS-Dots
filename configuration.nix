@@ -14,7 +14,7 @@
     ./modules/services.nix
     ./modules/games.nix
     ./modules/gnome.nix
-    ./modules/networking.nix
+    #./modules/networking.nix
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_latest;

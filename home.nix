@@ -13,8 +13,8 @@ in
     enable = true;
 
     # Explicitly set theme (optional - example using Catppuccin)
-    theme = spicePkgs.themes.catppuccin;
-    colorScheme = "mocha";
+    theme = spicePkgs.themes.defaultDynamic;
+    #colorScheme = "mocha";
 
     # Enable extensions & apps
     enabledExtensions = with spicePkgs.extensions; [
