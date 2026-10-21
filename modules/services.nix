@@ -6,10 +6,8 @@
       variant = "";
     };
   };
-  services.displayManager.gdm.enable = true;
-  services.printing.enable = true;
+  services.printing.enable = false;
   services.flatpak.enable = true;
-  networking.networkmanager.enable = true;
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   hardware.bluetooth.enable = true;
@@ -19,5 +17,19 @@
     alsa.support32Bit = true;
     pulse.enable = true;
   };
-  programs.dconf.enable = true;
+
+  services.displayManager.ly = {
+    enable = true;
+    x11Support = false;
+    settings = {
+      animation = "dur_file";
+      dur_file_path = "/etc/ly/blackhole-smooth-240x67.dur";
+      path = "/run/current-system/sw/bin:/run/wrappers/bin";
+      asterisk = "0x2756";
+      full_color = true;
+      vi_mode = true;
+      vi_default_mode = "normal";
+    };
+  };
+
 }

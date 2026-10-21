@@ -5,47 +5,69 @@
 }:
 
 {
-
   environment.systemPackages = with pkgs; [
-    # System utilities
-    git
-    curl
-    wget
-    btop
-    ripgrep
-    unzip
+    # Core System Utilities
     bluez
+    btop
+    curl
+    fastfetch
     killall
+    unzip
+    wget
+    zoxide
+    zathura
+    yazi
 
-    # Compilers
+    # Development Tools & Compilers
     clang
-    tree-sitter
+    gcc
+    clang-analyzer
+    clang-tools
+    glib
     gnumake
     nodejs
     rustup
+    tree-sitter
 
-    # Dev stuff
-    statix
-    lua-language-server
+    # Nix Tooling & Formatter
     alejandra
     nixd
     nixfmt
-    glib
-    clang-tools
-    clang-analyzer
-    # Editors
-    neovim
+    statix
+
+    # Language Servers
+    lua-language-server
+
+    # Search & Navigation Utilities
+    fd
+    fzf
+    ripgrep
 
     # Shells
     fish
-    zsh # Posix
     nushell
+
+    # Editors & IDEs
+    # neovim
+    vscodium
 
     # Browsers
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 
-    #misc
-    gsettings-desktop-schemas
+    # Caelestia
+    inputs.caelestia-shell.packages.${pkgs.stdenv.hostPlatform.system}.with-cli
+    inputs.caelestia-cli.packages.${pkgs.stdenv.hostPlatform.system}.with-shell
+
+    # Graphical Applications & Media
+    mpv
+    rnote
+
+    # pywal16
+
+    discord
+    aria2
+    unrar
+    iptables-nftables-compat
   ];
 
   programs.nix-ld = {
