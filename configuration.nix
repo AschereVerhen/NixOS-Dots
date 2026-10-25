@@ -3,15 +3,7 @@
 {
   imports = [
     ./hardware-configuration.nix
-    ./modules/packages.nix
-    ./modules/hyprland.nix
-    ./modules/nvidia.nix
-    ./modules/environment.nix
-    ./modules/bootloader.nix
-    ./modules/locale.nix
-    ./modules/services.nix
-    ./modules/games.nix
-    ./modules/networking.nix
+    ./modules/System
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_latest;

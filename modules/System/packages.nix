@@ -28,6 +28,8 @@
     nodejs
     rustup
     tree-sitter
+    git 
+    python
 
     # Nix Tooling & Formatter
     alejandra
@@ -46,9 +48,10 @@
     # Shells
     fish
     nushell
+    starship
 
     # Editors & IDEs
-    # neovim
+    neovim
     vscodium
 
     # Browsers
@@ -56,8 +59,7 @@
 
     # Caelestia
     inputs.caelestia-shell.packages.${pkgs.stdenv.hostPlatform.system}.with-cli
-    inputs.caelestia-cli.packages.${pkgs.stdenv.hostPlatform.system}.with-shell
-
+    # inputs.caelestia-cli.packages.${pkgs.stdenv.hostPlatform.system}.default
     # Graphical Applications & Media
     mpv
     rnote
