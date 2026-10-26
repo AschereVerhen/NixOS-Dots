@@ -16,7 +16,7 @@
     zathura
 
     # Development Tools & Compilers
-    clang
+    #clang
     gcc
     clang-analyzer
     clang-tools

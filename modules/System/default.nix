@@ -5,8 +5,8 @@
     ./bootloader.nix
     ./environment.nix
     ./locale.nix
-    ./hyprland.nix
     ./networking.nix
+    ./hyprland.nix
     ./nvidia.nix
     ./packages.nix
     ./portals.nix
