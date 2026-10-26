@@ -1,11 +1,11 @@
 {
-  description = "NixOS setup with end-4's Hyprland dots";
+  description = "NixOS setup";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
     quickshell = {
-      url = "github:quickshell-mirror/quickshell/7511545ee20664e3b8b8d3322c0ffe7567c56f7a";
+      url = "github:quickshell-mirror/quickshell/master";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     zen-browser = {
@@ -16,10 +16,14 @@
       url = "github:caelestia-dots/shell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # caelestia-cli = {
-    #   url = "github:caelestia-dots/cli";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
+    caelestia-cli = {
+      url = "github:caelestia-dots/cli";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    home-manager = {
+      url = "github:nix-community/home-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -28,7 +32,8 @@
       nixpkgs,
       quickshell,
       caelestia-shell,
-      # caelestia-cli,
+      caelestia-cli,
+      home-manager,
       ...
     }@inputs:
     let
@@ -40,7 +45,12 @@
         specialArgs = { inherit inputs; };
         modules = [
           ./configuration.nix
+          home-manager.nixosModules.home-manager
           {
+            home-manager.useGlobalPkgs = true;
+            home-manager.useUserPackages = true;
+            home-manager.extraSpecialArgs = { inherit inputs; };
+            home-manager.users.aschere = import ./modules/HomeManager;
           }
         ];
       };
