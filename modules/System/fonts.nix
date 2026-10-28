@@ -14,7 +14,7 @@
       roboto
 
       # Reading & Serifs
-      charis-sil
+      charis
 
       # Emojis & Symbols
       noto-fonts-color-emoji
