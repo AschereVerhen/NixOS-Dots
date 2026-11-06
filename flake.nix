@@ -13,7 +13,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     current-rice = {
-      url = "git+file:///home/aschere/.config/hypr";
+      url = "git+file:///home/aschere/dotfiles/hypr";
       flake = true;
     };
   };

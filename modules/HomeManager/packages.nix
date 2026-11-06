@@ -45,6 +45,8 @@
     nixfmt
     statix
     lua-language-server
+    rmpc
+    mpd
 
   ];
 }
