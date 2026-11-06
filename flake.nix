@@ -4,25 +4,17 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
-    quickshell = {
-      url = "github:quickshell-mirror/quickshell/master";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    caelestia-shell = {
-      url = "github:caelestia-dots/shell";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    caelestia-cli = {
-      url = "github:caelestia-dots/cli";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+    current-rice = {
+      url = "git+file:///home/aschere/.config/hypr";
+      flake = true;
     };
   };
 
@@ -30,9 +22,7 @@
     {
       self,
       nixpkgs,
-      quickshell,
-      caelestia-shell,
-      caelestia-cli,
+      current-rice,
       home-manager,
       ...
     }@inputs:

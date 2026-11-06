@@ -1,10 +1,8 @@
-{ lib, ... }:
-let
-  ricePath = ../../current-rice/rice.nix;
-in
+{ inputs, ... }:
 {
-  imports = lib.optional (builtins.pathExists ricePath) ricePath;
-
+  imports = [
+    inputs.current-rice.homeManagerModules.default
+  ];
   wayland.windowManager.hyprland = {
     enable = true;
     systemd.enable = false;

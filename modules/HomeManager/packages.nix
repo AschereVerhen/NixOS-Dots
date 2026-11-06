@@ -46,8 +46,5 @@
     statix
     lua-language-server
 
-    # Caelestia Environment
-    inputs.caelestia-shell.packages.${pkgs.stdenv.hostPlatform.system}.with-cli
-    inputs.caelestia-cli.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 }
