@@ -9,6 +9,7 @@
     # Graphical Applications & Browser
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     discord
+    transmission_4-gtk
     vscodium
     neovim
     rnote
@@ -17,7 +18,7 @@
 
     # Development Tools & Compilers
     #clang
-    gcc
+    clang
     clang-analyzer
     clang-tools
     glib
@@ -30,6 +31,7 @@
 
     # Search & Utilities
     fd
+    tree
     ripgrep
     btop
     fastfetch
@@ -38,6 +40,7 @@
 
     # Nix Tooling & Language Servers
     alejandra
+    gpu-screen-recorder
     nixd
     nixfmt
     statix

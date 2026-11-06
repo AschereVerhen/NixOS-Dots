@@ -1,18 +1,16 @@
-{ pkgs, ... }:
-
+{ lib, ... }:
+let
+  ricePath = ../../current-rice/rice.nix;
+in
 {
+  imports = lib.optional (builtins.pathExists ricePath) ricePath;
+
   wayland.windowManager.hyprland = {
     enable = true;
     systemd.enable = false;
     xwayland.enable = true;
   };
-  xdg.configFile."hypr/hyprland.lua".source = ../ConfigFiles/hyprland.lua;
 
-  home.packages = with pkgs; [
-    bibata-caelestia
-    bibata-cursors
-    bibata-cursors-translucent
-  ];
   programs.kitty = {
     enable = true;
 

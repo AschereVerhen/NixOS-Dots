@@ -10,16 +10,17 @@
     unzip
     bluez
     iptables-nftables-compat
+    gcc
 
-    # System AI service
-    ollama-cuda
   ];
 
   programs.nix-ld = {
     enable = true;
     libraries = with pkgs; [
       stdenv.cc.cc.lib
-      zlib
+      glib
+      yad
+      libx11
     ];
   };
 }
