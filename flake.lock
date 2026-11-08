@@ -2,11 +2,11 @@
   "nodes": {
     "current-rice": {
       "locked": {
-        "lastModified": 1793951619,
-        "narHash": "sha256-asUjevSXQ1pnX3pV2/vTLIFqx9mtr5c41JQAvW0wcI8=",
+        "lastModified": 1793953444,
+        "narHash": "sha256-kgiSDVYjsRgODfNyRwBl6EBg46Q8Zk6bK3CuM//Jh5M=",
         "ref": "refs/heads/SekaiPop",
-        "rev": "96d35bbe5b0e97168edd91d78dd3a9ffe46061bf",
-        "revCount": 10,
+        "rev": "b49e882731f8b96a982dd16f08219e78189f5caa",
+        "revCount": 17,
         "type": "git",
         "url": "file:///home/aschere/dotfiles/hypr"
       },

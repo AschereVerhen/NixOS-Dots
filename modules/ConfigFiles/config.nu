@@ -11,15 +11,7 @@ export def main [] {
 # $env.PERSISTENT_TOGGLES = ($nu.data-dir | path join "toggles" | open | from json)
   const functions_path = ($nu.default-config-dir | path join "functions")
   const config_path = ($functions_path | path dirname)
-# if not ($functions_path | path exists) {
-      # mkdir $functions_path
-      # print "Nu shell scripts are to be stored at:" $functions_path
-# }
-# if not ($functions_path | path join "mod.nu" | path exists) {
-      # touch ($functions_path | path join "mod.nu")
-# }
-# use $functions_path *
-###End of function section###
+##End of function section###
 
 ###End of Section ###
 
@@ -34,11 +26,11 @@ export def main [] {
   )
 # Define the file path string first.
   if ($colors and (which wal | is-not-empty) and not ((tty) =~ "tty")) {
-      mut user_wall_path = $env.PERSISTENT_TOGGLES | find "wallpath" | get value? | get 0?
-      if (($user_wall_path | path type) == "file") {
-        $user_wall_path = ((cat $user_wall_path) | lines | get 0)
-      }
-      let wallpath = ( $user_wall_path | default --empty ( "~/Pictures/Wallpapers/.current_wallpaper" | path expand ))
+      # mut user_wall_path = $env.PERSISTENT_TOGGLES | find "wallpath" | get value? | get 0?
+      # if (($user_wall_path | path type) == "file") {
+      #   $user_wall_path = ((cat $user_wall_path) | lines | get 0)
+      # }
+      let wallpath = ( ( "~/Pictures/Wallpapers/.current_wallpaper" | path expand ))
       job spawn { ^setsid wal -tqi $wallpath | ignore } }
 ###End of section###
 

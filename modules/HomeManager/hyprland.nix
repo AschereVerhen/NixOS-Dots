@@ -3,11 +3,6 @@
   imports = [
     inputs.current-rice.homeManagerModules.default
   ];
-  wayland.windowManager.hyprland = {
-    enable = true;
-    systemd.enable = false;
-    xwayland.enable = true;
-  };
 
   programs.kitty = {
     enable = true;

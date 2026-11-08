@@ -6,6 +6,7 @@
     ./packages.nix
     ./shell.nix
     ./wrappers.nix
+    ./cursors.nix
   ];
 
   home.username = "aschere";

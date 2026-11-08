@@ -47,6 +47,7 @@
     lua-language-server
     rmpc
     mpd
+    mpc
 
   ];
 }
