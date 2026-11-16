@@ -4,9 +4,12 @@
   imports = [
     ./hyprland.nix
     ./packages.nix
+    ./ghostty.nix
+    ./sway.nix
     ./shell.nix
     ./wrappers.nix
     ./cursors.nix
+    ./environment.nix
   ];
 
   home.username = "aschere";

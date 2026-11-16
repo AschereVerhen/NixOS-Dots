@@ -48,6 +48,8 @@
     rmpc
     mpd
     mpc
+    gnome-clocks
+    gnome-characters
 
   ];
 }

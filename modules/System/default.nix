@@ -7,6 +7,7 @@
     ./locale.nix
     ./networking.nix
     ./hyprland.nix
+    ./sway.nix
     ./fonts.nix
     ./nvidia.nix
     ./packages.nix

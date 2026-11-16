@@ -16,6 +16,14 @@
       url = "git+file:///home/aschere/dotfiles/hypr";
       flake = true;
     };
+    ghostty-cursor-shaders = {
+      url = "github:sahaj-b/ghostty-cursor-shaders";
+      flake = false;
+    };
+    ghostty-shaders-extra = {
+      url = "github:0xhckr/ghostty-shaders";
+      flake = false;
+    };
   };
 
   outputs =
@@ -39,7 +47,7 @@
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
-            home-manager.backupFileExtension = "backup";
+            home-manager.backupFileExtension = "hm_backup";
             home-manager.extraSpecialArgs = { inherit inputs; };
             home-manager.users.aschere = import ./modules/HomeManager;
           }
