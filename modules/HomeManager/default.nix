@@ -2,12 +2,8 @@
 
 {
   imports = [
-    ./hyprland.nix
-    ./packages.nix
-    ./ghostty.nix
-    ./sway.nix
+    ./Packages
     ./shell.nix
-    ./wrappers.nix
     ./cursors.nix
     ./environment.nix
   ];

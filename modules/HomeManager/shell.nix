@@ -1,28 +1,22 @@
 { ... }:
 
 {
-  programs.nushell = {
-    enable = true;
-    loadSessionVariables = true;
-    configFile.source = ../ConfigFiles/config.nu;
-    envFile.source = ../ConfigFiles/env.nu;
-  };
-
   programs.starship = {
     enable = true;
   };
 
   programs.zoxide = {
     enable = true;
-    enableNushellIntegration = true;
+    enableZshIntegration = true;
   };
 
   programs.fzf = {
     enable = true;
+    enableZshIntegration = true;
   };
   programs.yazi = {
     enable = true;
-    enableNushellIntegration = true;
+    enableZshIntegration = true;
 
     # Built-in declarative theme & icon configuration
     theme = {

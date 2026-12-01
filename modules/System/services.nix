@@ -7,7 +7,7 @@
     };
   };
   services.printing.enable = false;
-  services.flatpak.enable = true;
+  services.flatpak.enable = false;
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   hardware.bluetooth.enable = true;
@@ -31,5 +31,5 @@
       vi_default_mode = "normal";
     };
   };
-
+  services.gvfs.enable = true;
 }

@@ -17,6 +17,5 @@
     statix
     lua-language-server
     uv
-
   ];
 }
