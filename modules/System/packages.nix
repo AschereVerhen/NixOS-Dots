@@ -12,4 +12,5 @@
       glib
     ];
   };
+  programs.zsh.enable = true;
 }
